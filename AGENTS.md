@@ -46,3 +46,9 @@ Load the relevant skill under `.agents/skills/` when working on these areas:
 - `testing-laravel-rust-apps` — Writing feature tests, database/factory/seeder setup, faking subsystems, and testing jobs and scheduled code directly.
 - `inertia-frontend` — Building Inertia v3 + React + TypeScript pages, forms, shared props, and Vite Plus assets.
 - `upgrading-laravel-rust` — Upgrading `laravel-rust` to the latest release and applying applicable changes from the bundled `docs/upgrade.md`.
+
+## Ссылки на файлы в ответах
+
+- Пути к файлам пиши относительно корня проекта и только через `/`: `src/config/database.rs`.
+- Никогда не используй `\` и не начинай путь с `./` или `.\`.
+- Markdown-ссылки на файлы оформляй так: [src/config/database.rs](src/config/database.rs)
