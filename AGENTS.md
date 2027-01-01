@@ -2,6 +2,12 @@
 
 This is a full-stack Laravel for Rust application with an Inertia + Vue 3 + TypeScript + Tailwind frontend.
 
+## О проекте
+
+- **Party RSVP** — сервис приглашений на вечеринки: организатор создаёт вечеринку и рассылает приглашения, гости отвечают, придут или нет.
+- База данных — PostgreSQL. Фронтенд переведён со стартового React на Vue 3 (`@inertiajs/vue3`): страницы пишем только в `.vue`, React не возвращаем.
+- Отвечай пользователю на русском языке.
+
 ## Project Layout
 
 - `src/app.rs` — Application configuration (`Application::configure()`), migrations, auth, routing, and middleware.

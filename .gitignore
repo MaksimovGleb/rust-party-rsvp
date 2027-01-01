@@ -3,6 +3,7 @@
 .env
 .env.backup
 .env.production
+CLAUDE.local.md
 /.cargo/config.local.toml
 /.codex
 /.cursor/
