@@ -6,7 +6,7 @@
 
 - **Бэкенд**: [Laravel for Rust](https://laravel.com/rust/docs) (Rust, Axum, Tokio)
 - **База данных**: PostgreSQL
-- **Фронтенд**: Inertia + TypeScript + Tailwind (React, планируется переход на Vue)
+- **Фронтенд**: Inertia + Vue 3 + TypeScript + Tailwind
 
 ## Требования
 
